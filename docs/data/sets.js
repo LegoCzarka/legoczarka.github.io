@@ -1,5 +1,5 @@
 window.LEGO_DATA = {
-  "generated_at": "2026-12-12T15:54:51.258522Z",
+  "generated_at": "2026-12-13T14:49:33.269012Z",
   "sets": [
     {
       "set_num": "77117-1",
