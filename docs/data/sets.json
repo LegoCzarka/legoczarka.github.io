@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:36:41.611749Z",
+  "generated_at": "2026-12-18T06:58:16.283252Z",
   "sets": [
     {
       "set_num": "77117-1",
@@ -518,6 +518,20 @@
       "quantity": 1,
       "set_img_url": "https://cdn.rebrickable.com/media/sets/60369-1/130959.jpg",
       "set_url": "https://rebrickable.com/sets/60369-1/mobile-police-dog-training/"
+    },
+    {
+      "set_num": "60367-1",
+      "name": "Passenger Airplane",
+      "name_pl": "Samolot pasażerski",
+      "year": 2023,
+      "num_parts": 913,
+      "theme_id": 53,
+      "theme_name": "City",
+      "subtheme_name": "Airport",
+      "category_pl": "Lotnisko i samoloty",
+      "quantity": 1,
+      "set_img_url": "https://cdn.rebrickable.com/media/sets/60367-1/123632.jpg",
+      "set_url": "https://rebrickable.com/sets/60367-1/passenger-airplane/"
     },
     {
       "set_num": "30645-1",
